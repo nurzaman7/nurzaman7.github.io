@@ -41,6 +41,15 @@ const projects = [
     href: "https://github.com/nurzaman7/dockmaster",
   },
   {
+    id: "sys-08",
+    title: "Airgraft",
+    category: "OTA / firmware delivery",
+    status: "public",
+    description:
+      "Software-defined OTA for microcontrollers: firmware from a declarative spec, built in pinned toolchains, signed, and delivered over Wi-Fi or through a Bluetooth gateway with rollback.",
+    href: "https://github.com/nurzaman7/airgraft",
+  },
+  {
     id: "sys-02",
     title: "Agent Skills Interoperability Lab",
     category: "agent systems",
